@@ -22,6 +22,8 @@ Analyze the relationship of tendency and discover the crime pattern in New Orlea
 * Row : 122.536
 * Column : 21
 
+https://www.kaggle.com/ericgoldberg/safety-and-crime-911-calls-new-orleans-2018
+
 ## 3. Data Inspection
 > 1) Suitability Check (Diagram)
 ![image](https://user-images.githubusercontent.com/44600628/87881062-ae051b80-ca31-11ea-8d42-86007ba0e9fb.png)
